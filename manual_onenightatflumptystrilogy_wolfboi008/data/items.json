@@ -1,0 +1,203 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+  "data": [
+    {
+      "count": 1,
+      "name": "Flumpty's 1 Normal Mode Access",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Games & Nights"
+      ],
+      "progression": true
+    },
+    {
+      "count": "6",
+      "name": "Flumpty's 1 - Normal Mode Progressive Hour",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Hours"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Flumpty's 1 Hard-Boiled Mode Access",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Games & Nights"
+      ],
+      "progression": true
+    },
+    {
+      "count": "6",
+      "name": "Flumpty's 1 - Hard-Boiled Mode Progressive Hour",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Hours"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Flumpty's 2 Normal Mode Access",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Games & Nights"
+      ],
+      "progression": true
+    },
+    {
+      "count": "6",
+      "name": "Flumpty's 2 - Normal Mode Progressive Hour",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Hours"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Flumpty's 2 Hard-Boiled Mode Access",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Games & Nights"
+      ],
+      "progression": true
+    },
+    {
+      "count": "6",
+      "name": "Flumpty's 2 - Hard-Boiled Mode Progressive Hour",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Hours"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Flumpty's 3 Normal Mode Access",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Games & Nights"
+      ],
+      "progression": true
+    },
+    {
+      "count": "6",
+      "name": "Flumpty's 3 - Normal Mode Progressive Hour",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Hours"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Flumpty's 3 Flumpty Night Access",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Games & Nights"
+      ],
+      "progression": true
+    },
+    {
+      "count": "6",
+      "name": "Flumpty's 3 - Flumpty Night Progressive Hour",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Hours"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Flumpty's 3 Hard-Boiled Mode Access",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Games & Nights"
+      ],
+      "progression": true
+    },
+    {
+      "count": "6",
+      "name": "Flumpty's 3 - Hard-Boiled Mode Progressive Hour",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Hours"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Sunny Side Up Egg",
+      "category": [
+        "Filler Eggs"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Over Easy Egg",
+      "category": [
+        "Filler Eggs"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Scrambled Egg",
+      "category": [
+        "Filler Eggs"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Omelette",
+      "category": [
+        "Filler Eggs"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Soft Boiled Egg",
+      "category": [
+        "Filler Eggs"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Hard Boiled Egg",
+      "category": [
+        "Filler Eggs"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Poached Egg",
+      "category": [
+        "Filler Eggs"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Deep Fried Egg",
+      "category": [
+        "Filler Eggs"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Egg Yolk",
+      "category": [
+        "Filler Eggs"
+      ],
+      "filler": true
+    }
+  ]
+}

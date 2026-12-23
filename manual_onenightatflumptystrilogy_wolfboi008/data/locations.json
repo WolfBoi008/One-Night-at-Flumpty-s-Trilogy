@@ -1,0 +1,1042 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+  "data": [
+    {
+      "name": "Flumpty's 1 - Listen to Phone Call",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Extras"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 1 - Honk Clown Nose",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Extras"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 1 - Honk Dog Nose",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Extras"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 1 - Click Cactus",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Extras"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 1 - Normal Mode 12AM",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Hoursanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 1 - Normal Mode 1AM",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:1|"
+    },
+    {
+      "name": "Flumpty's 1 - Normal Mode 2AM",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 1 - Normal Mode 3AM",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:3|"
+    },
+    {
+      "name": "Flumpty's 1 - Normal Mode 4AM",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 1 - Normal Mode 5AM",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:5|"
+    },
+    {
+      "name": "Flumpty's 1 - Normal Mode HAM",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:6|"
+    },
+    {
+      "name": "HAM",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:6|",
+      "victory": true
+    },
+    {
+      "name": "Flumpty's 1 - Hard-Boiled Mode 12AM",
+      "region": "Flumpty's 1 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Hoursanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 1 - Hard-Boiled Mode 1AM",
+      "region": "Flumpty's 1 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 1 - Hard-Boiled Mode Progressive Hour:1|"
+    },
+    {
+      "name": "Flumpty's 1 - Hard-Boiled Mode 2AM",
+      "region": "Flumpty's 1 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 1 - Hard-Boiled Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 1 - Hard-Boiled Mode 3AM",
+      "region": "Flumpty's 1 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 1 - Hard-Boiled Mode Progressive Hour:3|"
+    },
+    {
+      "name": "Flumpty's 1 - Hard-Boiled Mode 4AM",
+      "region": "Flumpty's 1 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 1 - Hard-Boiled Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 1 - Hard-Boiled Mode 5AM",
+      "region": "Flumpty's 1 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 1 - Hard-Boiled Mode Progressive Hour:5|"
+    },
+    {
+      "name": "Flumpty's 1 - Hard-Boiled Mode HAM",
+      "region": "Flumpty's 1 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 1 - Hard-Boiled Mode Progressive Hour:6|"
+    },
+    {
+      "name": "Hard-Boiled HAM",
+      "region": "Flumpty's 1 Hard-Boiled Mode",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|Flumpty's 1 - Hard-Boiled Mode Progressive Hour:6|",
+      "victory": true
+    },
+    {
+      "name": "Flumpty's 1 - Block Flumpty Bumpty",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Blocksanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 1 - Flumpty Bumpty Jumpscare",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 1 - Block Birthday Boy Blam",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:1|"
+    },
+    {
+      "name": "Flumpty's 1 - Birthday Boy Blam Jumpscare",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:1|"
+    },
+    {
+      "name": "Flumpty's 1 - Block The Beaver",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 1 - The Beaver Jumpscare",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 1 - Block The Redman",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 1 - The Redman Jumpscare",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 1 - Block Grunkfuss the Clown",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:6|"
+    },
+    {
+      "name": "Flumpty's 1 - Grunkfuss the Clown Jumpscare",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 1 - Block Golden Flumpty",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 1 - Golden Flumpty Jumpscare",
+      "region": "Flumpty's 1 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 1",
+        "Flumpty's 1 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 2 - Listen to Phone Call",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Extras"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 2 - Honk Freddy's Nose",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Extras"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 2 - Normal Mode 12AM",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Hoursanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 2 - Normal Mode 1AM",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:1|"
+    },
+    {
+      "name": "Flumpty's 2 - Normal Mode 2AM",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 2 - Normal Mode 3AM",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:3|"
+    },
+    {
+      "name": "Flumpty's 2 - Normal Mode 4AM",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 2 - Normal Mode 5AM",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:5|"
+    },
+    {
+      "name": "Flumpty's 2 - Normal Mode SPAM",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:6|"
+    },
+    {
+      "name": "SPAM",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:6|",
+      "victory": true
+    },
+    {
+      "name": "Flumpty's 2 - Hard-Boiled Mode 12AM",
+      "region": "Flumpty's 2 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Hoursanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 2 - Hard-Boiled Mode 1AM",
+      "region": "Flumpty's 2 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 2 - Hard-Boiled Mode Progressive Hour:1|"
+    },
+    {
+      "name": "Flumpty's 2 - Hard-Boiled Mode 2AM",
+      "region": "Flumpty's 2 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 2 - Hard-Boiled Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 2 - Hard-Boiled Mode 3AM",
+      "region": "Flumpty's 2 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 2 - Hard-Boiled Mode Progressive Hour:3|"
+    },
+    {
+      "name": "Flumpty's 2 - Hard-Boiled Mode 4AM",
+      "region": "Flumpty's 2 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 2 - Hard-Boiled Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 2 - Hard-Boiled Mode 5AM",
+      "region": "Flumpty's 2 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 2 - Hard-Boiled Mode Progressive Hour:5|"
+    },
+    {
+      "name": "Flumpty's 2 - Hard-Boiled Mode SPAM",
+      "region": "Flumpty's 2 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 2 - Hard-Boiled Mode Progressive Hour:6|"
+    },
+    {
+      "name": "Hard-Boiled SPAM",
+      "region": "Flumpty's 2 Hard-Boiled Mode",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|Flumpty's 2 - Hard-Boiled Mode Progressive Hour:6|",
+      "victory": true
+    },
+    {
+      "name": "Flumpty's 2 - Block Flumpty Bumpty",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Blocksanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 2 - Flumpty Bumpty Jumpscare",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 2 - Block Birthday Boy Blam",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:1|"
+    },
+    {
+      "name": "Flumpty's 2 - Birthday Boy Blam Jumpscare",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:1|"
+    },
+    {
+      "name": "Flumpty's 2 - Block The Redman",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:3|"
+    },
+    {
+      "name": "Flumpty's 2 - The Redman Jumpscare",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:3|"
+    },
+    {
+      "name": "Flumpty's 2 - Block Grunkfuss the Clown",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 2 - Grunkfuss the Clown Jumpscare",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 2 - Block Golden Flumpty",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 2 - Golden Flumpty Jumpscare",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 2 - Block The Owl",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Blocksanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 2 - The Owl Jumpscare",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 2 - Block Eyesaur",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 2 - Eyesaur Jumpscare",
+      "region": "Flumpty's 2 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 2",
+        "Flumpty's 2 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 3 - Listen to Phone Call",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Extras"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 3 - Honk Dog Nose",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Extras"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 3 - Click Cactus (CAM 1)",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Extras"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 3 - Normal Mode 12AM",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 3 - Normal Mode 1AM",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:1|"
+    },
+    {
+      "name": "Flumpty's 3 - Normal Mode 2AM",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 3 - Normal Mode 3AM",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:3|"
+    },
+    {
+      "name": "Flumpty's 3 - Normal Mode 4AM",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 3 - Normal Mode 5AM",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:5|"
+    },
+    {
+      "name": "Flumpty's 3 - Normal Mode 6AM...?",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:6|"
+    },
+    {
+      "name": "Flumpty's 3 - Flumpty Night 12AM",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 3 - Flumpty Night 1AM",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:1|"
+    },
+    {
+      "name": "Flumpty's 3 - Flumpty Night 2AM",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 3 - Flumpty Night 3AM",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:3|"
+    },
+    {
+      "name": "Flumpty's 3 - Flumpty Night 4AM",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 3 - Flumpty Night 5AM",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:5|"
+    },
+    {
+      "name": "Flumpty's 3 - Flumpty Night SALAMI",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:6|"
+    },
+    {
+      "name": "SALAMI",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:6|",
+      "victory": true
+    },
+    {
+      "name": "Flumpty's 3 - Hard-Boiled Mode 12AM",
+      "region": "Flumpty's 3 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 3 - Hard-Boiled Mode 1AM",
+      "region": "Flumpty's 3 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Hard-Boiled Mode Progressive Hour:1|"
+    },
+    {
+      "name": "Flumpty's 3 - Hard-Boiled Mode 2AM",
+      "region": "Flumpty's 3 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Hard-Boiled Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 3 - Hard-Boiled Mode 3AM",
+      "region": "Flumpty's 3 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Hard-Boiled Mode Progressive Hour:3|"
+    },
+    {
+      "name": "Flumpty's 3 - Hard-Boiled Mode 4AM",
+      "region": "Flumpty's 3 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Hard-Boiled Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 3 - Hard-Boiled Mode 5AM",
+      "region": "Flumpty's 3 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Hard-Boiled Mode Progressive Hour:5|"
+    },
+    {
+      "name": "Flumpty's 3 - Hard-Boiled Mode 6AM",
+      "region": "Flumpty's 3 Hard-Boiled Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Hoursanity"
+      ],
+      "requires": "|Flumpty's 3 - Hard-Boiled Mode Progressive Hour:6|"
+    },
+    {
+      "name": "6AM",
+      "region": "Flumpty's 3 Hard-Boiled Mode",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|Flumpty's 3 - Hard-Boiled Mode Progressive Hour:6|",
+      "victory": true
+    },
+    {
+      "name": "Flumpty's 3 - Block Birthday Boy Blam",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:1|"
+    },
+    {
+      "name": "Flumpty's 3 - Birthday Boy Blam Jumpscare",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:1|"
+    },
+    {
+      "name": "Flumpty's 3 - Block Grunkfuss",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 3 - Grunkfuss Jumpscare",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 3 - Block The Redman",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 3 - The Redman Jumpscare",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 3 - Block The Beavowl",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 3 - The Beavowl Jumpscare",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 3 - Block Eyesaur",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 3 - Eyesaur Jumpscare",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 3 - Block Golden Flumpty",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 3 - Golden Flumpty Jumpscare",
+      "region": "Flumpty's 3 Normal Mode",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 3 - Block Hallway Flumpty",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Blocksanity"
+      ],
+      "requires": []
+    },
+    {
+      "name": "Flumpty's 3 - Block Furnace Flumpty",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:1|"
+    },
+    {
+      "name": "Flumpty's 3 - Block Laser Doors Flumpty",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 3 - Block Spider Flumpty",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 3 - Block Eyeball Flumpty",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:2|"
+    },
+    {
+      "name": "Flumpty's 3 - Block Popup Flumpty",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:3|"
+    },
+    {
+      "name": "Flumpty's 3 - Block Door Power Lever Flumpty",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 3 - Block Shadow Flumpty",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Blocksanity"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:4|"
+    },
+    {
+      "name": "Flumpty's 3 - Flumpty Jumpscare",
+      "region": "Flumpty's 3 Flumpty Night",
+      "category": [
+        "One Night at Flumpty's 3",
+        "Flumpty's 3 - Jumpscaresanity",
+        "Jumpscaresanity"
+      ],
+      "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:4|"
+    },
+    {
+      "name": "Eggs and Bacon",
+      "region": "All Games",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|Flumpty's 1 Normal Mode Access| AND |Flumpty's 1 - Normal Mode Progressive Hour:6| AND |Flumpty's 2 Normal Mode Access| AND |Flumpty's 2 - Normal Mode Progressive Hour:6| AND |Flumpty's 3 Normal Mode Access| AND |Flumpty's 3 - Normal Mode Progressive Hour:6| AND |Flumpty's 3 Flumpty Night Access| AND |Flumpty's 3 - Flumpty Night Progressive Hour:6|",
+      "victory": true
+    },
+    {
+      "name": "The Omelette",
+      "region": "All Games",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|@Games & Nights:7| AND |@Hours:42|",
+      "victory": true
+    }
+  ]
+}

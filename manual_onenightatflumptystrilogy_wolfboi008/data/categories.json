@@ -1,0 +1,16 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.categories.schema.json",
+    "One Night at Flumpty's 1": {
+        "hidden": true
+    },
+    "One Night at Flumpty's 2": {
+        "hidden": true
+    },
+    "One Night at Flumpty's 3": {
+        "hidden": true
+    },
+    "Jumpscaresanity": {
+        "yaml_option": ["jumpscaresanity"],
+        "hidden": true
+    }
+}

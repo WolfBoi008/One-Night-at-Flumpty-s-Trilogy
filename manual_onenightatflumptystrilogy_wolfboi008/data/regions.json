@@ -1,0 +1,48 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+  "All Games": {
+    "connects_to": [
+      "Flumpty's 1 Normal Mode",
+      "Flumpty's 2 Normal Mode",
+      "Flumpty's 3 Normal Mode"
+    ],
+    "requires": [],
+    "starting": true
+  },
+  "Flumpty's 1 Normal Mode": {
+    "connects_to": [
+      "Flumpty's 1 Hard-Boiled Mode"
+    ],
+    "requires": "|Flumpty's 1 Normal Mode Access|"
+  },
+  "Flumpty's 1 Hard-Boiled Mode": {
+    "connects_to": [],
+    "requires": "|Flumpty's 1 - Normal Mode Progressive Hour:6| AND |Flumpty's 1 Hard-Boiled Mode Access|"
+  },
+  "Flumpty's 2 Normal Mode": {
+    "connects_to": [
+      "Flumpty's 2 Hard-Boiled Mode"
+    ],
+    "requires": "|Flumpty's 2 Normal Mode Access|"
+  },
+  "Flumpty's 2 Hard-Boiled Mode": {
+    "connects_to": [],
+    "requires": "|Flumpty's 2 - Normal Mode Progressive Hour:6| AND |Flumpty's 2 Hard-Boiled Mode Access|"
+  },
+  "Flumpty's 3 Normal Mode": {
+    "connects_to": [
+      "Flumpty's 3 Flumpty Night"
+    ],
+    "requires": "|Flumpty's 3 Normal Mode Access|"
+  },
+  "Flumpty's 3 Flumpty Night": {
+    "connects_to": [
+      "Flumpty's 3 Hard-Boiled Mode"
+    ],
+    "requires": "|Flumpty's 3 - Normal Mode Progressive Hour:6| AND |Flumpty's 3 Flumpty Night Access|"
+  },
+  "Flumpty's 3 Hard-Boiled Mode": {
+    "connects_to": [],
+    "requires": "|Flumpty's 3 - Flumpty Night Progressive Hour:6| AND |Flumpty's 3 Hard-Boiled Mode Access|"
+  }
+}
