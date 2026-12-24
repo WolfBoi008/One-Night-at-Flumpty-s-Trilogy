@@ -55,7 +55,7 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     if world.options.goal.value in range (4, 6) and "One Night at Flumpty's 3" not in world.options.game_select.value:
         raise OptionError(f"ALERT! {world.player_name} selected a Goal that involves One Night at Flumpty's 3, but removed that game from the Game Select Option. Please either add it back to Game Select or choose a different Goal.")
     # Force generation to fail if the Player's Goal involves all games and they have not added all 3 games in Game Select.
-    if world.options.goal.value >= 6 and len(set(world.options.game_select.value)) <= 3:
+    if world.options.goal.value >= 6 and len(set(world.options.game_select.value)) < 3:
         raise OptionError(f"ALERT! {world.player_name} selected a Goal that involves all 3 games, but removed some from the Game Select Option. Please either add them back to Game Select or choose a different Goal.")
     # Force generation to fail if the Player removes their starting game from the Game Select list.
     if world.options.starting_game.value == 0 and "One Night at Flumpty's 1" not in world.options.game_select.value:
