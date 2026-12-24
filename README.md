@@ -16,6 +16,7 @@
 - Progressive Hours (Progression)
 - Types of Eggs (Filler)
 ## Checks
+- Various Interactables
 - Checks for every Hour in the Nights
 - Blocking Enemies
 ## Options
